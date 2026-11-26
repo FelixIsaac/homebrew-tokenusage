@@ -1,25 +1,25 @@
 class Tokenusage < Formula
   desc "Fast Rust CLI/TUI/GUI token usage tracker for Codex, Claude Code, Gemini CLI, OpenCode, and Antigravity usage."
   homepage "https://tokenusage.org"
-  version "1.12.1"
+  version "1.13.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.12.1/tokenusage-aarch64-apple-darwin.tar.xz"
-      sha256 "85f0924c30e80792f297e3b4505f9e54b0118b212336084e46a215944704c486"
+      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.13.0/tokenusage-aarch64-apple-darwin.tar.xz"
+      sha256 "744281a00b7dd63ddfe64bc68ef2664947224ada210858adb44f7595e95a883d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.12.1/tokenusage-x86_64-apple-darwin.tar.xz"
-      sha256 "75aaf0dca00eb6fc9d8c81b641cdfb6a03f08348ab7f117938dd52c14e7b83fe"
+      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.13.0/tokenusage-x86_64-apple-darwin.tar.xz"
+      sha256 "f74773337f076ee350fcb770259771033fe82a29564eaa167cd0a3224d9ad03e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.12.1/tokenusage-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8ce4ff5db861d600d076e0db7ae5d0a7d180a376f9f5eb0513aca3be4e17d76a"
+      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.13.0/tokenusage-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bd6a9dd1b7c88a67de16bf1f9ac4540d25bf9220b49e707fe58bc9ff224cce36"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.12.1/tokenusage-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b46f3ce3b05fa76525158069a9c84f1603a2f75e41a7ddb97566254baa3906b1"
+      url "https://github.com/FelixIsaac/tokenusage/releases/download/v1.13.0/tokenusage-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "228286807dc39009b6940e1b436648777944c5d6d46a67a87f74a7900225f4fd"
     end
   end
   license "MIT"
